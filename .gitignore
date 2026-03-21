@@ -1,0 +1,42 @@
+# Java / Maven
+target/
+*.log
+*.class
+out/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / Secrets
+.env
+.env.*
+application.properties
+application.yml
+
+# Frontend
+node_modules/
+dist/
+build/
+.cache/
+
+# Logs
+logs/
+*.log
+
+# Misc
+*.swp
+*.swo
+
+# Optional (safe extras)
+*.jar
+*.war
+*.zip
+src/main/resources/application.properties
