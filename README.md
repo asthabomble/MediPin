@@ -3,7 +3,6 @@
 Demo Video : https://drive.google.com/file/d/1T6J6tAvx-FAvbcOUlGgCd7W2YaCVKqgr/view?usp=sharing 
 
 MediPin is a location-based **emergency assistance platform** that helps users quickly find the **nearest hospitals and clinics within a 5km radius**, get **real-time navigation routes**, and follow **step-by-step first-aid instructions** during critical medical situations.
-
 The goal is simple:
 When every second matters, **reduce panic and guide users to the fastest medical help**.
 
